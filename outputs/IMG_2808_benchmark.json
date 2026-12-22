@@ -1,0 +1,7 @@
+{
+  "type": "equation_problem",
+  "latex_text": "12.83. In the three-stage amplifier of Fig. 12.126, (W/L)_{1-7} = 20 \\mu m/0.18 \\mu m.\\n(a) Determine the phase margin.\\n(b) Place a capacitor between nodes X and Y so as to obtain a phase margin of 60°. What is the unity-gain bandwidth under this condition?\\n(c) Repeat (b) if the compensation capacitor is tied between X and ground and compare the results.",
+  "components": [],
+  "connections": [],
+  "uncertain_items": []
+}

@@ -1,0 +1,153 @@
+{
+  "source_image": "IMG_2808.jpeg",
+  "extractor": "OpenCV_Geometric_Topology_v3",
+  "components": [
+    {
+      "id": "MOS_1",
+      "type": "PMOS",
+      "value": null
+    },
+    {
+      "id": "MOS_2",
+      "type": "PMOS",
+      "value": null
+    },
+    {
+      "id": "MOS_3",
+      "type": "PMOS",
+      "value": null
+    },
+    {
+      "id": "MOS_4",
+      "type": "PMOS",
+      "value": null
+    },
+    {
+      "id": "MOS_5",
+      "type": "NMOS",
+      "value": null
+    },
+    {
+      "id": "MOS_6",
+      "type": "NMOS",
+      "value": null
+    },
+    {
+      "id": "MOS_7",
+      "type": "NMOS",
+      "value": null
+    },
+    {
+      "id": "CAP_1",
+      "type": "Capacitor",
+      "value": "100 fF"
+    },
+    {
+      "id": "ISRC_1",
+      "type": "CurrentSource",
+      "value": "1 mA"
+    }
+  ],
+  "connections": [
+    {
+      "from": "MOS_1.G",
+      "to": "V_BIAS"
+    },
+    {
+      "from": "MOS_1.S",
+      "to": "VDD"
+    },
+    {
+      "from": "MOS_1.D",
+      "to": "V_BIAS"
+    },
+    {
+      "from": "MOS_2.G",
+      "to": "V_BIAS"
+    },
+    {
+      "from": "MOS_2.S",
+      "to": "VDD"
+    },
+    {
+      "from": "MOS_2.D",
+      "to": "NET_2"
+    },
+    {
+      "from": "MOS_3.G",
+      "to": "V_BIAS"
+    },
+    {
+      "from": "MOS_3.S",
+      "to": "VDD"
+    },
+    {
+      "from": "MOS_3.D",
+      "to": "NET_3"
+    },
+    {
+      "from": "MOS_4.G",
+      "to": "V_BIAS"
+    },
+    {
+      "from": "MOS_4.S",
+      "to": "VDD"
+    },
+    {
+      "from": "MOS_4.D",
+      "to": "NET_4"
+    },
+    {
+      "from": "MOS_5.G",
+      "to": "NET_1"
+    },
+    {
+      "from": "MOS_5.D",
+      "to": "NET_2"
+    },
+    {
+      "from": "MOS_5.S",
+      "to": "GND"
+    },
+    {
+      "from": "MOS_6.G",
+      "to": "NET_2"
+    },
+    {
+      "from": "MOS_6.D",
+      "to": "NET_3"
+    },
+    {
+      "from": "MOS_6.S",
+      "to": "GND"
+    },
+    {
+      "from": "MOS_7.G",
+      "to": "NET_3"
+    },
+    {
+      "from": "MOS_7.D",
+      "to": "NET_4"
+    },
+    {
+      "from": "MOS_7.S",
+      "to": "GND"
+    },
+    {
+      "from": "CAP_1.PLUS",
+      "to": "NET_4"
+    },
+    {
+      "from": "CAP_1.MINUS",
+      "to": "GND"
+    },
+    {
+      "from": "ISRC_1.PLUS",
+      "to": "V_BIAS"
+    },
+    {
+      "from": "ISRC_1.MINUS",
+      "to": "GND"
+    }
+  ]
+}

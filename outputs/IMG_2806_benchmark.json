@@ -1,0 +1,7 @@
+{
+  "type": "equation_problem",
+  "latex_text": "12.68. Suppose the amplifier in Example 12-41 is described by \n\\[ H(s) = \\frac{A_0}{\\left(1 + \\frac{s}{\\omega_{p1}}\\right) \\left(1 + \\frac{s}{\\omega_{p2}}\\right)} \\quad (12.203) \\]\nwhere $\\omega_{p2} \\gg \\omega_{p1}$. Compute the phase margin if the circuit is employed in a feedback system with $K = 0.5$.",
+  "components": [],
+  "connections": [],
+  "uncertain_items": []
+}

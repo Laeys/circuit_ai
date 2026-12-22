@@ -1,0 +1,142 @@
+{
+  "problem_text": "12.83. In the three-stage amplifier of Fig. 12.126, (W/L)₁₋₇ = 20 μm/0.18 μm.",
+  "components": [
+    {
+      "id": "M1",
+      "type": "NMOS",
+      "value": null
+    },
+    {
+      "id": "M2",
+      "type": "PMOS",
+      "value": null
+    },
+    {
+      "id": "M3",
+      "type": "PMOS",
+      "value": null
+    },
+    {
+      "id": "M4",
+      "type": "PMOS",
+      "value": null
+    },
+    {
+      "id": "M5",
+      "type": "NMOS",
+      "value": null
+    },
+    {
+      "id": "M6",
+      "type": "PMOS",
+      "value": null
+    },
+    {
+      "id": "VDD",
+      "type": "Supply",
+      "value": "1.8 V"
+    },
+    {
+      "id": "Vout",
+      "type": "Node",
+      "value": null
+    },
+    {
+      "id": "1mA",
+      "type": "CurrentSource",
+      "value": "1 mA"
+    },
+    {
+      "id": "100fF",
+      "type": "Capacitor",
+      "value": "100 fF"
+    }
+  ],
+  "connections": [
+    {
+      "from": "M1.G",
+      "to": "Vin"
+    },
+    {
+      "from": "M1.S",
+      "to": "GND"
+    },
+    {
+      "from": "M1.D",
+      "to": "M2.G"
+    },
+    {
+      "from": "M2.S",
+      "to": "GND"
+    },
+    {
+      "from": "M2.D",
+      "to": "M3.G"
+    },
+    {
+      "from": "M3.S",
+      "to": "VDD"
+    },
+    {
+      "from": "M3.D",
+      "to": "M4.G"
+    },
+    {
+      "from": "M4.S",
+      "to": "VDD"
+    },
+    {
+      "from": "M4.D",
+      "to": "M5.G"
+    },
+    {
+      "from": "M5.S",
+      "to": "GND"
+    },
+    {
+      "from": "M5.D",
+      "to": "M6.G"
+    },
+    {
+      "from": "M6.S",
+      "to": "VDD"
+    },
+    {
+      "from": "M6.D",
+      "to": "Vout"
+    },
+    {
+      "from": "Vout",
+      "to": "100fF"
+    },
+    {
+      "from": "100fF",
+      "to": "GND"
+    },
+    {
+      "from": "1mA",
+      "to": "M1.S"
+    },
+    {
+      "from": "1mA",
+      "to": "M2.S"
+    },
+    {
+      "from": "1mA",
+      "to": "M3.S"
+    },
+    {
+      "from": "1mA",
+      "to": "M4.S"
+    },
+    {
+      "from": "1mA",
+      "to": "M5.S"
+    },
+    {
+      "from": "1mA",
+      "to": "M6.S"
+    }
+  ],
+  "uncertain_items": []
+}

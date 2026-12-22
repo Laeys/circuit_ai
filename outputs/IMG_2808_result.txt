@@ -1,0 +1,133 @@
+```json
+{
+  "components": [
+    {
+      "id": "M1",
+      "type": "NMOS",
+      "value": null
+    },
+    {
+      "id": "M2",
+      "type": "PMOS",
+      "value": null
+    },
+    {
+      "id": "M3",
+      "type": "NMOS",
+      "value": null
+    },
+    {
+      "id": "M4",
+      "type": "PMOS",
+      "value": null
+    },
+    {
+      "id": "M5",
+      "type": "NMOS",
+      "value": null
+    },
+    {
+      "id": "M6",
+      "type": "PMOS",
+      "value": null
+    },
+    {
+      "id": "CurrentSource",
+      "type": "CurrentSource",
+      "value": "1 mA"
+    },
+    {
+      "id": "Capacitor",
+      "type": "Capacitor",
+      "value": "100 fF"
+    }
+  ],
+  "connections": [
+    {
+      "from": "CurrentSource.正極",
+      "to": "M3.源極"
+    },
+    {
+      "from": "CurrentSource.負極",
+      "to": "M1.源極"
+    },
+    {
+      "from": "M1.漏極",
+      "to": "M2.源極"
+    },
+    {
+      "from": "M2.漏極",
+      "to": "M4.源極"
+    },
+    {
+      "from": "M4.漏極",
+      "to": "M6.源極"
+    },
+    {
+      "from": "M6.漏極",
+      "to": "Vout"
+    },
+    {
+      "from": "M3.漏極",
+      "to": "M2.漏極"
+    },
+    {
+      "from": "M3.漏極",
+      "to": "M4.漏極"
+    },
+    {
+      "from": "M3.漏極",
+      "to": "M5.源極"
+    },
+    {
+      "from": "M5.漏極",
+      "to": "Vout"
+    },
+    {
+      "from": "M1.漏極",
+      "to": "Vin"
+    },
+    {
+      "from": "M4.漏極",
+      "to": "Y"
+    },
+    {
+      "from": "M5.漏極",
+      "to": "Vout"
+    },
+    {
+      "from": "VDD",
+      "to": "M3.漏極"
+    },
+    {
+      "from": "VDD",
+      "to": "M4.漏極"
+    },
+    {
+      "from": "VDD",
+      "to": "M6.漏極"
+    },
+    {
+      "from": "VDD",
+      "to": "M2.漏極"
+    },
+    {
+      "from": "VDD",
+      "to": "M1.漏極"
+    },
+    {
+      "from": "VDD",
+      "to": "M5.漏極"
+    },
+    {
+      "from": "Vout",
+      "to": "Capacitor.正極"
+    },
+    {
+      "from": "Capacitor.負極",
+      "to": "Ground"
+    }
+  ],
+  "uncertain_items": []
+}
+```

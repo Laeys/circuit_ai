@@ -1,0 +1,7 @@
+{
+  "type": "equation_problem",
+  "latex_text": "12.65. Consider a one-pole circuit whose open-loop transfer function is given by $ H(s) = \\frac{A_0}{1 + \\frac{s}{\\omega_0}} $.",
+  "components": [],
+  "connections": [],
+  "uncertain_items": []
+}

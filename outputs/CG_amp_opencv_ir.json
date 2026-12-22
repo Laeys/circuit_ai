@@ -1,0 +1,95 @@
+{
+  "source_image": "CG_amp.png",
+  "extractor": "OpenCV_Generalization_v4",
+  "components": [
+    {
+      "id": "MOS_1",
+      "type": "NMOS",
+      "value": null
+    },
+    {
+      "id": "CAP_1",
+      "type": "Capacitor",
+      "value": null
+    },
+    {
+      "id": "CAP_2",
+      "type": "Capacitor",
+      "value": null
+    },
+    {
+      "id": "RES_1",
+      "type": "Resistor",
+      "value": null
+    },
+    {
+      "id": "RES_2",
+      "type": "Resistor",
+      "value": null
+    },
+    {
+      "id": "RES_3",
+      "type": "Resistor",
+      "value": null
+    },
+    {
+      "id": "RES_4",
+      "type": "Resistor",
+      "value": null
+    }
+  ],
+  "connections": [
+    {
+      "from": "MOS_1.G",
+      "to": "NET_5"
+    },
+    {
+      "from": "MOS_1.D",
+      "to": "NET_3"
+    },
+    {
+      "from": "MOS_1.S",
+      "to": "NET_4"
+    },
+    {
+      "from": "CAP_1.P1",
+      "to": "NET_3"
+    },
+    {
+      "from": "CAP_1.P2",
+      "to": "GND"
+    },
+    {
+      "from": "CAP_2.P1",
+      "to": "NET_2"
+    },
+    {
+      "from": "CAP_2.P2",
+      "to": "GND"
+    },
+    {
+      "from": "RES_1.P1",
+      "to": "VDD"
+    },
+    {
+      "from": "RES_1.P2",
+      "to": "NET_3"
+    },
+    {
+      "from": "RES_2.P1",
+      "to": "NET_4"
+    },
+    {
+      "from": "RES_2.P2",
+      "to": "NET_2"
+    },
+    {
+      "from": "RES_4.P1",
+      "to": "NET_1"
+    },
+    {
+      "from": "RES_4.P2",
+      "to": "NET_2"
+    }
+  ]
+}
